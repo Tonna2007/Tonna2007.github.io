@@ -1,9 +1,5 @@
 User-agent: *
 Disallow:
 Allow: /
-Allow: /sitemap.xml
-Allow: /nkwummuo/
-Allow: /nkwummuo/sitemap.xml
 
-Sitemap: https://tonna2007.github.io/nkwummuo/sitemap.xml
-Sitemap: https://tonna2007.github.io/sitemap.xml
+Sitemap: https://nkwummuo1of.netlify.app/sitemap.xml
